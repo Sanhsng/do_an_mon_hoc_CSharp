@@ -1,0 +1,332 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\quanlyquannuoc\\giaodientrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|solutionrelative:quanlyquannuoc\\giaodientrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\quanlyquannuoc\\guinguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|solutionrelative:quanlyquannuoc\\guinguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|d:\\laptrinhwindowsc#\\doanquanlyquannuoc\\quanlyquannuoc\\quanlyquannuoc\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|solutionrelative:quanlyquannuoc\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\quanlyquannuoc\\guidangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|solutionrelative:quanlyquannuoc\\guidangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\quanlyquannuoc\\quanlynv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|solutionrelative:quanlyquannuoc\\quanlynv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\quanlyquannuoc\\giaodientrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|solutionrelative:quanlyquannuoc\\giaodientrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|d:\\laptrinhwindowsc#\\doanquanlyquannuoc\\quanlyquannuoc\\quanlyquannuoc\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|solutionrelative:quanlyquannuoc\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\quanlyquannuoc\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|solutionrelative:quanlyquannuoc\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\quanlyquannuoc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|solutionrelative:quanlyquannuoc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1E8E898-58E9-45E3-AE9D-CDAD04743FA0}|BAL\\BAL.csproj|D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\bal\\balquanlysanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1E8E898-58E9-45E3-AE9D-CDAD04743FA0}|BAL\\BAL.csproj|solutionrelative:bal\\balquanlysanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\quanlyquannuoc\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|solutionrelative:quanlyquannuoc\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\quanlyquannuoc\\quanlynv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|solutionrelative:quanlyquannuoc\\quanlynv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47F65D1E-AE1D-4B0A-80C5-3F4E7D447138}|BEL\\BEL.csproj|D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\bel\\belquanlysanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47F65D1E-AE1D-4B0A-80C5-3F4E7D447138}|BEL\\BEL.csproj|solutionrelative:bel\\belquanlysanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{020780FC-E951-4226-9468-33FC36244A56}|DAL\\DAL.csproj|D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\dal\\daldangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{020780FC-E951-4226-9468-33FC36244A56}|DAL\\DAL.csproj|solutionrelative:dal\\daldangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{020780FC-E951-4226-9468-33FC36244A56}|DAL\\DAL.csproj|D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\dal\\dalquanlysanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{020780FC-E951-4226-9468-33FC36244A56}|DAL\\DAL.csproj|solutionrelative:dal\\dalquanlysanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47F65D1E-AE1D-4B0A-80C5-3F4E7D447138}|BEL\\BEL.csproj|D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\bel\\beldangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47F65D1E-AE1D-4B0A-80C5-3F4E7D447138}|BEL\\BEL.csproj|solutionrelative:bel\\beldangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\quanlyquannuoc\\guidangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|solutionrelative:quanlyquannuoc\\guidangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\quanlyquannuoc\\guidangnhap.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\GUI.csproj|solutionrelative:quanlyquannuoc\\guidangnhap.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\QuanLyQuanNuoc.csproj|D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\quanlyquannuoc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6CFCA62-37A7-474C-A863-456E6CE7305E}|QuanLyQuanNuoc\\QuanLyQuanNuoc.csproj|solutionrelative:quanlyquannuoc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QuanLyNV.cs [Design]",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyNV.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNuoc\\QuanLyNV.cs",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyNV.cs [Design]",
+              "RelativeToolTip": "QuanLyQuanNuoc\\QuanLyNV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T13:15:24.469Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GUINguoiDung.cs [Design]",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\GUINguoiDung.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNuoc\\GUINguoiDung.cs",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\GUINguoiDung.cs [Design]",
+              "RelativeToolTip": "QuanLyQuanNuoc\\GUINguoiDung.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T13:15:24.484Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GUIDangNhap.cs [Design]",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\GUIDangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNuoc\\GUIDangNhap.cs",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\GUIDangNhap.cs [Design]",
+              "RelativeToolTip": "QuanLyQuanNuoc\\GUIDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T13:15:24.481Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\App.config",
+              "RelativeDocumentMoniker": "QuanLyQuanNuoc\\App.config",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\App.config",
+              "RelativeToolTip": "QuanLyQuanNuoc\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-04-24T13:19:50.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GiaoDienTrangChu.cs [Design]",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\GiaoDienTrangChu.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNuoc\\GiaoDienTrangChu.cs",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\GiaoDienTrangChu.cs [Design]",
+              "RelativeToolTip": "QuanLyQuanNuoc\\GiaoDienTrangChu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T13:15:24.472Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GiaoDienTrangChu.cs",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\GiaoDienTrangChu.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNuoc\\GiaoDienTrangChu.cs",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\GiaoDienTrangChu.cs",
+              "RelativeToolTip": "QuanLyQuanNuoc\\GiaoDienTrangChu.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T13:15:24.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HoaDon.cs [Design]",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\HoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNuoc\\HoaDon.cs",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\HoaDon.cs [Design]",
+              "RelativeToolTip": "QuanLyQuanNuoc\\HoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T13:15:24.452Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SanPham.cs [Design]",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\SanPham.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNuoc\\SanPham.cs",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\SanPham.cs [Design]",
+              "RelativeToolTip": "QuanLyQuanNuoc\\SanPham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T13:15:24.467Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNuoc\\Program.cs",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\Program.cs",
+              "RelativeToolTip": "QuanLyQuanNuoc\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T13:15:24.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BALQuanLySanPham.cs",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\BAL\\BALQuanLySanPham.cs",
+              "RelativeDocumentMoniker": "BAL\\BALQuanLySanPham.cs",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\BAL\\BALQuanLySanPham.cs",
+              "RelativeToolTip": "BAL\\BALQuanLySanPham.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T13:15:24.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BELQuanLySanPham.cs",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\BEL\\BELQuanLySanPham.cs",
+              "RelativeDocumentMoniker": "BEL\\BELQuanLySanPham.cs",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\BEL\\BELQuanLySanPham.cs",
+              "RelativeToolTip": "BEL\\BELQuanLySanPham.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T13:15:24.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "QuanLyNV.cs",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyNV.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNuoc\\QuanLyNV.cs",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyNV.cs",
+              "RelativeToolTip": "QuanLyQuanNuoc\\QuanLyNV.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAD4vxoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T13:15:24.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HoaDon.cs",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\HoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNuoc\\HoaDon.cs",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\HoaDon.cs",
+              "RelativeToolTip": "QuanLyQuanNuoc\\HoaDon.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAjwA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T13:15:23.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DALQuanLySanPham.cs",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\DAL\\DALQuanLySanPham.cs",
+              "RelativeDocumentMoniker": "DAL\\DALQuanLySanPham.cs",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\DAL\\DALQuanLySanPham.cs",
+              "RelativeToolTip": "DAL\\DALQuanLySanPham.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T13:15:24.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BELDangNhap.cs",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\BEL\\BELDangNhap.cs",
+              "RelativeDocumentMoniker": "BEL\\BELDangNhap.cs",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\BEL\\BELDangNhap.cs",
+              "RelativeToolTip": "BEL\\BELDangNhap.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T13:15:24.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GUIDangNhap.cs",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\GUIDangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNuoc\\GUIDangNhap.cs",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\GUIDangNhap.cs",
+              "RelativeToolTip": "QuanLyQuanNuoc\\GUIDangNhap.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T13:15:24.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DALDangNhap.cs",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\DAL\\DALDangNhap.cs",
+              "RelativeDocumentMoniker": "DAL\\DALDangNhap.cs",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\DAL\\DALDangNhap.cs",
+              "RelativeToolTip": "DAL\\DALDangNhap.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwBAAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T13:15:24.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GUIDangNhap.Designer.cs",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\GUIDangNhap.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNuoc\\GUIDangNhap.Designer.cs",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\GUIDangNhap.Designer.cs",
+              "RelativeToolTip": "QuanLyQuanNuoc\\GUIDangNhap.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T13:15:24.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyQuanNuoc\\Program.cs",
+              "ToolTip": "D:\\LapTrinhWindowsC#\\DoAnQuanLyQuanNuoc\\QuanLyQuanNuoc\\QuanLyQuanNuoc\\Program.cs",
+              "RelativeToolTip": "QuanLyQuanNuoc\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T13:15:24.48Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
